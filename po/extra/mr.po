@@ -1,0 +1,67 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the extra package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: extra\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-08-04 12:27+0000\n"
+"PO-Revision-Date: 2025-01-18 16:16+0000\n"
+"Last-Translator: Prachi Joshi <josprachi@yahoo.com>\n"
+"Language-Team: Marathi <https://l10n.elementary.io/projects/desktop/dock-"
+"extra/mr/>\n"
+"Language: mr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 5.9.2\n"
+
+#: data/dock.metainfo.xml.in:11
+msgid "Dock"
+msgstr ""
+
+#: data/dock.metainfo.xml.in:12
+msgid "Launch apps and switch between them"
+msgstr "अ‍ॅप्स लाँच करा आणि त्यांच्यामध्ये स्विच करा"
+
+#: data/dock.metainfo.xml.in:21
+msgid "elementary, Inc."
+msgstr "एलिमेंटरी, Inc ."
+
+#: data/dock.metainfo.xml.in:29 data/dock.metainfo.xml.in:35
+#: data/dock.metainfo.xml.in:41 data/dock.metainfo.xml.in:56
+#: data/dock.metainfo.xml.in:68
+msgid "Updated translations"
+msgstr "अद्ययावत भाषांतर"
+
+#: data/dock.metainfo.xml.in:42
+msgid "Open context menus with long-press"
+msgstr ""
+
+#: data/dock.metainfo.xml.in:43
+msgid "Cycle through windows when hovering over an app with drag-and-drop"
+msgstr ""
+
+#: data/dock.metainfo.xml.in:44
+msgid "Improve memory usage"
+msgstr ""
+
+#: data/dock.metainfo.xml.in:45
+msgid "Fix dock bounds when hide mode is 'Never'"
+msgstr ""
+
+#: data/dock.metainfo.xml.in:69
+msgid "Fixes a crash when dragging a file that's not a launcher to the dock"
+msgstr "लाँचर नसलेली फाइल डॉकवर ड्रॅग करताना क्रॅशचे निराकरण करते"
+
+#: data/dock.metainfo.xml.in:70
+msgid ""
+"Hide badges, progressbars, and running indicators while dragging a launcher"
+msgstr "लाँचर ड्रॅग करताना बॅज, प्रोग्रेसबार आणि रनिंग इंडिकेटर लपवा"
+
+#: data/dock.metainfo.xml.in:84
+msgid "Complete rewrite 🎉️"
+msgstr "पूर्ण पुनर्लेखन"
